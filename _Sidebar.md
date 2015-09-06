@@ -6,19 +6,19 @@
     * Filesystem
 
         * [index.html](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
-        * materialize
-        * scripts
+        * /materialize
+        * /scripts
             * infohandler.js
             * jmri-core.js
             * protoEngine.js
             * script-selector.js
             * ui.js
             * websockets.js
-        * models
+        * /models
             * ft-a.js
-        * prototypes
+        * [/prototypes](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-prototypes)
             * f7-a.json
-        * decoders
+        * /decoders
             * generic.js
             * loksound.js
 
