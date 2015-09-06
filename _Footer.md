@@ -1,10 +1,3 @@
-
-***
-**If you have a question that this wiki doesn't answer, please join our Gitter chat room!** Someone there can probably answer your question.
-
-[![Join the chat at https://gitter.im/k4kfh/LocoThrottleJS](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/k4kfh/LocoThrottleJS?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-***
-
 ####Acknowledgements:
 
 * locoThrottle.js's UI would not be possible without [MaterializeCSS](http://materializecss.com)
