@@ -3,7 +3,7 @@
     * This is an unfinished category.
 * **Developers**
     * **Filesystem**
-        * [`index.html`](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
+        * [`index.html`](https://github.com/k4kfh/LocoThrottleJS/wiki/File:-index.html)
         * [`/materialize`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-materialize)
         * [`/scripts`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-scripts)
             * `infohandler.js`
