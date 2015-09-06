@@ -20,7 +20,7 @@
             * _Develop your own_
         * [`/decoders`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-decoders)
             * [`generic.js`](https://github.com/k4kfh/LocoThrottleJS/wiki/File:-generic.js)
-            * _Develop your own_
+            * [_Make your own!_](https://github.com/k4kfh/LocoThrottleJS/wiki/Develop-your-own:-decoder.js)
 
 ---
 
