@@ -10,6 +10,6 @@ Sorry, with the unfinished nature of locoThrottle.js, we don't have any Wiki pag
 
 ##Developers
 
-Here are all the pages that may be of interest to developers.
+Hey y'all! Please see the "Developers" section of the sidebar. You can also shoot me (`k4kfh`) a message if you have a question, or post an issue here. I appreciate any/all help!
 
 
