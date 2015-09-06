@@ -2,7 +2,7 @@
 This file is the "translator" for specific DCC decoders. It allows locoThrottle.js as a whole to remain decoder-agnostic. Everything related to decoder functions (sound, lights, etc) is a function in this file. The functions are the same in every decoder.js file, but can contain whatever is needed to make the decoder do whatever it needs to do.
 
 ##How do I write my own?
-...let me get back to you on that...
+Basically you duplicate the bundled `loksound.js` script, with the functions adjusted for your decoder. More detailed instructions? Yeah...let me get back to you on that...
 
 ---
 
