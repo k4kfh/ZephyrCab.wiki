@@ -20,7 +20,6 @@
             * _Develop your own_
         * [`/decoders`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-decoders)
             * [`generic.js`](https://github.com/k4kfh/LocoThrottleJS/wiki/File:-generic.js)
-            * `loksound.js`
             * _Develop your own_
 
 ---
