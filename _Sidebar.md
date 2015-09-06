@@ -4,24 +4,24 @@
 * **Developers**
     * [Basic Program Structure](https://github.com/k4kfh/LocoThrottleJS/wiki/Basic-Program-Structure)
     * **Filesystem**
-        * [index.html](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
-        * /materialize
-        * /scripts
-            * infohandler.js
-            * jmri-core.js
-            * protoEngine.js
-            * script-selector.js
-            * ui.js
-            * websockets.js
-        * /models
-            * ft-a.js
+        * [`index.html`](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
+        * `/materialize`
+        * `/scripts`
+            * `infohandler.js`
+            * `jmri-core.js`
+            * `protoEngine.js`
+            * `script-selector.js`
+            * `ui.js`
+            * `websockets.js`
+        * `/models`
+            * `ft-a.js`
             * _Develop your own_
-        * [/prototypes](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-prototypes)
-            * f7-a.json
+        * [`/prototypes`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-prototypes)
+            * `f7-a.json`
             * _Develop your own_
-        * [/decoders](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-decoders)
-            * generic.js
-            * loksound.js
+        * [`/decoders`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-decoders)
+            * `generic.js`
+            * `loksound.js`
             * _Develop your own_
 
 ---
