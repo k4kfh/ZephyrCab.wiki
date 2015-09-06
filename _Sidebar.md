@@ -13,7 +13,7 @@
             * `script-selector.js`
             * `ui.js`
             * `websockets.js`
-        * `/models`
+        * [`/models`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-models)
             * `ft-a.js`
             * _Develop your own_
         * [`/prototypes`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-prototypes)
