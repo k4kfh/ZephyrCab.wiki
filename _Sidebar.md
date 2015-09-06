@@ -4,7 +4,6 @@
 * **Developers**
     * [Basic Program Structure](https://github.com/k4kfh/LocoThrottleJS/wiki/Basic-Program-Structure)
     * Filesystem
-
         * [index.html](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
         * /materialize
         * /scripts
