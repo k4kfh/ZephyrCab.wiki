@@ -1,0 +1,2 @@
+##What does it do?
+This is the only HTML file in the entire program. This contains every part of the web UI, and has every core JS file in it's \<head\> section. More information on the structure of this is to come, but I will go ahead and say that the only way we were able to contain everything in a single HTML file is thanks to MaterializeCSS's fantastic tabs system.
