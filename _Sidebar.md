@@ -6,7 +6,7 @@
     * **Filesystem**
         * [`index.html`](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
         * `/materialize`
-        * `/scripts`
+        * [`/scripts`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-scripts)
             * `infohandler.js`
             * `jmri-core.js`
             * `protoEngine.js`
