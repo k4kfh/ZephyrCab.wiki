@@ -15,14 +15,14 @@
             * websockets.js
         * /models
             * ft-a.js
-            * Develop your own
+            * _Develop your own_
         * [/prototypes](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-prototypes)
             * f7-a.json
-            * Develop your own
+            * _Develop your own_
         * [/decoders](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-decoders)
             * generic.js
             * loksound.js
-            * Develop your own
+            * _Develop your own_
 
 ---
 
