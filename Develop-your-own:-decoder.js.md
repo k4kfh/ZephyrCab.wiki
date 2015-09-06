@@ -24,3 +24,5 @@ This file is the "translator" for specific DCC decoders. It allows locoThrottle.
 This function is responsible for keeping the notch sound accurate on your decoder (when applicable). Not all decoders support this, but I (I being `k4kfh`) was fortunate enough to have a LokSound decoder for an EMD FT-A that does support it. I thought this was a super cool feature, so I wanted to make sure I didn't leave out the option to harness it.
 
 This function is called by the other functions responsible for notching, and is only called with the arguments `"up"` or `"down"` normally, however the `decoder.js` standard does have a `"reset"` option which resets the sound notch to 0 (Idle).
+
+---
