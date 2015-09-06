@@ -1,0 +1,1 @@
+This folder is simply a container for the MaterializeCSS files. Don't mess with it, don't worry about it. It's just there.
