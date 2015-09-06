@@ -4,7 +4,7 @@
 * **Developers**
     * **Filesystem**
         * [`index.html`](https://github.com/k4kfh/LocoThrottleJS/wiki/File---index.html)
-        * `/materialize`
+        * [`/materialize`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-materialize)
         * [`/scripts`](https://github.com/k4kfh/LocoThrottleJS/wiki/Folder:-scripts)
             * `infohandler.js`
             * `jmri-core.js`
