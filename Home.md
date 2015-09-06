@@ -6,7 +6,7 @@ If you have a question about the program that the wiki doesn't answer, you can v
 
 ##Users
 
-Sorry, with the unfinished nature of locoThrottle.js, we don't have any Wiki pages for normal users just yet. Worry you not normal people, your wiki pages are coming!
+Sorry, with the unfinished nature of locoThrottle.js, we don't have any Wiki pages for normal users just yet. Fear not, normal people, your wiki pages are coming!
 
 ##Developers
 
