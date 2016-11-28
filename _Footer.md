@@ -1,6 +1,6 @@
 ####Acknowledgements:
 
-* locoThrottle.js's UI would not be possible without [MaterializeCSS](http://materializecss.com)
+* ZephyrCab's UI would not be possible without [MaterializeCSS](http://materializecss.com)
 * **Physics Engine**
     * Mr. Bruce Kingsley of [BruceKModelTrains.com](http://brucekmodeltrains.com) was unbelievably helpful with the physics engine. Without him it would not have been possible (at least not for MANY more years).
     * Mr. Chris Jakeman of the [_Open Rails_](http://openrails.org) Dev Team was also very helpful with the physics engine.
